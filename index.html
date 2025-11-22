@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>To-Do List App UI</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="app">
+
+    <!-- Theme toggle -->
+    <div class="theme-switch">
+      <input type="checkbox" class="toggle-theme">
+      <div class="slider"></div>
+    </div>
+
+    <!-- Topbar -->
+    <div class="topbar">
+      <div class="logo">
+        <div class="logo-mark"></div>
+        <div class="logo-text">TickList</div>
+      </div>
+      <div class="controls">
+        <input class="search" type="text" placeholder="Search task..." />
+        <div class="view-toggle">
+          <div class="toggle active">All</div>
+          <div class="toggle">Today</div>
+          <div class="toggle">Done</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main content -->
+    <div class="content">
+
+      <!-- Sidebar -->
+      <div class="panel left">
+        <div class="panel-head">
+          <div class="title">My Lists</div>
+          <div class="btn">＋</div>
+        </div>
+        <div class="lists">
+          <div class="item active">
+            <div class="dot"></div><span>Personal</span>
+            <div class="count">8</div>
+          </div>
+          <div class="item">
+            <div class="dot accent"></div><span>Work</span>
+            <div class="count">12</div>
+          </div>
+          <div class="item">
+            <div class="dot success"></div><span>Groceries</span>
+            <div class="count">3</div>
+          </div>
+          <div class="item">
+            <div class="dot plus">＋</div><span>Create list</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main tasks -->
+      <div class="panel main">
+        <div class="add-task">
+          <input type="text" class="task-input" placeholder="What needs to be done?" />
+          <div class="actions">
+            <div class="btn">P1</div>
+            <div class="btn">Today</div>
+            <div class="btn primary">Add</div>
+          </div>
+        </div>
+        <div class="task-header"><span>Today</span><span>3 tasks</span></div>
+        <div class="task-list">
+          <div class="task">
+            <div class="check"></div>
+            <div class="body">
+              <div class="name">Finish portfolio case study</div>
+              <div class="sub">Write notes</div>
+            </div>
+            <div class="meta">
+              <div class="tag">Work</div>
+              <div class="time">2h</div>
+            </div>
+          </div>
+          <div class="task">
+            <div class="check checked"></div>
+            <div class="body">
+              <div class="name done">Send project files</div>
+              <div class="sub">Compress designs</div>
+            </div>
+            <div class="meta">
+              <div class="tag">Client</div>
+            </div>
+          </div>
+          <div class="task">
+            <div class="check"></div>
+            <div class="body">
+              <div class="name">Buy ingredients</div>
+              <div class="sub">Yam, eggs, tomatoes</div>
+            </div>
+            <div class="meta">
+              <div class="tag success">Groceries</div>
+              <div class="time">Evening</div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bar">
+          <div class="btn">Clear completed</div>
+          <div>Completed: <b>12</b></div>
+        </div>
+      </div>
+
+      <!-- Right quick notes -->
+      <div class="panel right">
+        <div class="title">Quick Notes</div>
+        <div class="note">Idea: micro-interaction</div>
+        <div class="note">Checklist: Daily review</div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <span>Made with care</span>
+      <span>v1.0</span>
+    </div>
+  </div>
+</body>
+
+</html>
